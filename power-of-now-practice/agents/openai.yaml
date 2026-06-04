@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "当下的力量实践"
+  short_description: "用《当下的力量》的框架做临在、觉察、接纳和臣服练习。"
+  default_prompt: "用《当下的力量》的视角，陪我处理当下的情绪、关系或压力，并给出一个可以马上做的练习。"
